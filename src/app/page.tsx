@@ -42,7 +42,7 @@ export async function generateMetadata(): Promise<Metadata> {
       // Brand-led description with concrete trust signals. Includes license #,
       // 5-star review claim (verify GBP rating before deploy), and phone for
       // direct-call attribution. Length 152ch — under Google's 155–160 truncation.
-      "Adilay Roofing — licensed Philadelphia roofers (PA184779). Roof replacement, repair & 24/7 emergency. 5-star reviews. Free estimates (267) 255-3620.",
+      "Adilay Roofing — licensed Philadelphia roofers (PA184779). Roof replacement, repair & 24-hour emergency. 5-star reviews. Free estimates (267) 255-3620.",
     keywords: [
       "roofer Philadelphia",
       "roofing contractor Philadelphia",
@@ -184,7 +184,7 @@ export default async function Home() {
   const heroHeadlineWhite = "Philadelphia's Trusted";
   const heroHeadlineRed = "Roofing Contractor";
   const heroSubheadline =
-    "Roof repair, replacement & 24/7 emergency — family-owned, licensed PA184779.";
+    "Roof repair, replacement & 24-hour emergency — family-owned, licensed PA184779.";
 
   const whyChooseUs = fallbackWhyChooseUs;
 
@@ -588,7 +588,7 @@ export default async function Home() {
                     <Link href="/services/roof-repair" className="text-brand-red font-semibold hover:underline">Roof repair</Link> and <Link href="/services/roof-leak-repair" className="text-brand-red font-semibold hover:underline">roof leak repair</Link> &mdash; flashing, shingle, and flat-roof seam repairs
                   </li>
                   <li>
-                    <Link href="/services/emergency-roof-repair" className="text-brand-red font-semibold hover:underline">24/7 emergency roof repair</Link> &mdash; same-day tarping and leak containment
+                    <Link href="/services/emergency-roof-repair" className="text-brand-red font-semibold hover:underline">24-hour emergency roof repair</Link> &mdash; same-day tarping and leak containment
                   </li>
                   <li>
                     <Link href="/services/flat-roofing" className="text-brand-red font-semibold hover:underline">Flat roofing</Link> &mdash; the dominant roof style on Philadelphia row homes and commercial buildings

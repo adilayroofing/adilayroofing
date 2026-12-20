@@ -299,7 +299,7 @@ export default function Footer() {
                   <p>Sun&ndash;Fri: {company.hours.weekdays}</p>
                   <p>Sat: {company.hours.saturday}</p>
                   {company.emergency && (
-                    <p className="text-brand-red font-medium mt-1">24/7 Emergency Service</p>
+                    <p className="text-brand-red font-medium mt-1">24-Hour Emergency Service, Sun&ndash;Fri</p>
                   )}
                 </div>
               </li>

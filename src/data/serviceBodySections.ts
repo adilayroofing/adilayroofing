@@ -328,7 +328,7 @@ export const SERVICE_BODY_SECTIONS: Record<string, BodySection[]> = {
     },
     {
       heading: "Same-Day Tarping and Temporary Weatherproofing",
-      html: "<p>If your roof has active leaks or visible damage after a storm, tarping is the priority — stop the secondary damage before scheduling permanent repairs. Our <strong>same-day emergency tarping service</strong> covers Philadelphia and the close suburbs: we install heavy-duty 6-mil reinforced tarp over the damaged area, secured with sandbags or screwed-down 1x4 furring strips, with proper overlap to shed water. Tarping holds for 30-60 days while the permanent repair is scheduled and any insurance claim is processed. Tarping cost is typically reimbursable through your homeowner's insurance. Roof actively leaking right now? Go straight to our <a href=\"/services/emergency-roof-repair\">24/7 emergency roof repair in Philadelphia</a> — that team dispatches day or night.</p>",
+      html: "<p>If your roof has active leaks or visible damage after a storm, tarping is the priority — stop the secondary damage before scheduling permanent repairs. Our <strong>same-day emergency tarping service</strong> covers Philadelphia and the close suburbs: we install heavy-duty 6-mil reinforced tarp over the damaged area, secured with sandbags or screwed-down 1x4 furring strips, with proper overlap to shed water. Tarping holds for 30-60 days while the permanent repair is scheduled and any insurance claim is processed. Tarping cost is typically reimbursable through your homeowner's insurance. Roof actively leaking right now? Go straight to our <a href=\"/services/emergency-roof-repair\">24-hour emergency roof repair in Philadelphia</a> — that team dispatches day or night, Sunday through Friday.</p>",
     },
     {
       heading: "The Insurance Claim Process — How to Maximize Your Coverage",
@@ -370,7 +370,7 @@ export const SERVICE_BODY_SECTIONS: Record<string, BodySection[]> = {
     },
     {
       heading: "Active Leak Emergency Response",
-      html: "<p>If you have water actively coming through your ceiling, follow this in order: <strong>contain the water</strong> (place a bucket and put a hole in the ceiling drywall to release trapped water — sounds counterintuitive but prevents the entire ceiling from collapsing under the water weight), <strong>protect electronics and valuables</strong> in the affected area, <strong>call us at (267) 255-3620</strong> for same-day emergency response (24/7 for active leaks), and <strong>document with photos</strong> for any insurance claim. Our typical response time for active leaks in Philadelphia is 2-6 hours during business hours, same-day after hours.</p>",
+      html: "<p>If you have water actively coming through your ceiling, follow this in order: <strong>contain the water</strong> (place a bucket and put a hole in the ceiling drywall to release trapped water — sounds counterintuitive but prevents the entire ceiling from collapsing under the water weight), <strong>protect electronics and valuables</strong> in the affected area, <strong>call us at (267) 255-3620</strong> for same-day emergency response (24 hours, Sunday–Friday, for active leaks), and <strong>document with photos</strong> for any insurance claim. Our typical response time for active leaks in Philadelphia is 2-6 hours during business hours, same-day after hours.</p>",
     },
   ],
 

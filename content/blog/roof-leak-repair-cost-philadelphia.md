@@ -20,7 +20,7 @@ faq:
   - question: "What's the cheapest a roof leak can be fixed for?"
     answer: "On the low end, isolated repairs like replacing 2 to 5 cracked shingles, sealing a single popped nail, or replacing a single vent pipe boot run $300 to $500. Below $300 is rare unless it's a very minor cosmetic issue. Beware of any contractor quoting under $200 for a 'real' leak repair, that price typically buys a tar-and-caulk patch that fails in 1 to 3 years rather than a proper material-and-flashing repair."
   - question: "How much is emergency roof leak repair in Philadelphia?"
-    answer: "Emergency stabilization (a 24/7 call to tarp and contain an active leak) runs $300 to $800 in Philadelphia. The permanent repair is priced separately based on the actual damage and follows after the emergency is stable. Total cost on a typical emergency call (stabilization plus permanent repair) usually falls at $800 to $2,500. After-hours and weekend calls sometimes add a modest service premium. We never inflate emergency pricing because a homeowner is in a desperate situation; the written estimate uses the same labor rates as a scheduled call."
+    answer: "Emergency stabilization (an emergency call to tarp and contain an active leak) runs $300 to $800 in Philadelphia. The permanent repair is priced separately based on the actual damage and follows after the emergency is stable. Total cost on a typical emergency call (stabilization plus permanent repair) usually falls at $800 to $2,500. After-hours and Sunday calls sometimes add a modest service premium. We never inflate emergency pricing because a homeowner is in a desperate situation; the written estimate uses the same labor rates as a scheduled call."
   - question: "What does it cost to repair a flashing leak around a Philadelphia chimney?"
     answer: "A proper step plus counter flashing rebuild around a Philadelphia chimney runs $800 to $2,500 depending on chimney size, roof access, and whether mortar re-pointing is also needed. Simple jobs on a single-story flat-roofed rowhome with a small brick chimney fall at the low end. Larger chimneys, steep slate roofs in Chestnut Hill or Mount Airy, or chimneys also requiring re-pointing run $2,000 to $4,000. We covered the full chimney flashing question in detail in our recent guide on how to tell if chimney flashing was installed correctly."
   - question: "When is repairing a roof not worth it compared to replacement?"
@@ -66,7 +66,7 @@ Anything over $4,500 usually pushes into "consider replacement" territory, where
 
 ## What an Emergency Call Adds
 
-If the leak is active and you need 24/7 response, there's an emergency stabilization fee on top of the permanent repair cost.
+If the leak is active and you need emergency response, there's an emergency stabilization fee on top of the permanent repair cost.
 
 | Cost Component | Typical Range |
 |---|---|
@@ -76,7 +76,7 @@ If the leak is active and you need 24/7 response, there's an emergency stabiliza
 
 The emergency fee covers same-day dispatch, the tarp and stabilization materials, and the labor to stop the active water intrusion. The permanent repair is scheduled for the next available dry weather window and priced based on the actual damage we find once the roof is stable.
 
-Adilay Roofing keeps emergency pricing fair. We don't inflate quotes because a homeowner is in a stressful situation. The written estimate uses the same hourly labor rates as a scheduled call. After-hours or weekend emergency response may add a modest premium, but it's spelled out in writing before any work starts.
+Adilay Roofing keeps emergency pricing fair. We don't inflate quotes because a homeowner is in a stressful situation. The written estimate uses the same hourly labor rates as a scheduled call. After-hours or Sunday emergency response may add a modest premium, but it's spelled out in writing before any work starts.
 
 For more on what to do during an active leak, see our [Emergency Roof Leak Repair guide](/blog/emergency-roof-leak-repair-philadelphia).
 
@@ -196,7 +196,7 @@ Call **[(267) 255-3620](tel:+12672553620)** or [request a free repair estimate](
 - You have a repair estimate in hand and want a second opinion
 - A previous repair didn't hold and you want to know why
 - You're not sure whether to repair or replace and want both options priced
-- You need 24/7 emergency stabilization right now
+- You need emergency stabilization right now
 
 We do leak repairs and emergency response across Philadelphia, Bucks, Montgomery, Delaware, and Chester County. Same-day or next-day diagnosis on most calls. Written estimates with itemized scope, materials, decking allowance, and warranty terms on every job, even the small ones.
 

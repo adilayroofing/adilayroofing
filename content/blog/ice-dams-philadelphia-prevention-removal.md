@@ -36,7 +36,7 @@ Every January, somewhere in Philadelphia or Bucks or Montgomery County, the same
 
 That's an ice dam. They are the single most common cause of winter roof leaks in the Philadelphia region, and they're entirely preventable. This guide explains exactly what causes ice dams, what to do if you have one right now, and how to make sure you never get another one.
 
-**Got water coming through your ceiling right now?** Call **[(267) 255-3620](tel:+12672553620)**. We provide 24/7 emergency response across Philadelphia and the surrounding counties. Adilay Roofing crews can be on most Philadelphia blocks within an hour during business hours and will tarp, contain the leak, and walk you through what comes next.
+**Got water coming through your ceiling right now?** Call **[(267) 255-3620](tel:+12672553620)**. We provide 24-hour emergency response, Sunday through Friday, across Philadelphia and the surrounding counties. Adilay Roofing crews can be on most Philadelphia blocks within an hour during business hours and will tarp, contain the leak, and walk you through what comes next.
 
 ## What Actually Causes an Ice Dam
 

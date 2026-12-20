@@ -570,7 +570,7 @@ export const services: Service[] = [
           description: "Nor'easters and summer thunderstorms lift tabs and crease shingles at the windward side.",
         },
       ],
-      footnote: `Water coming through the ceiling? See our <a href="/services/roof-leak-repair">roof leak repair</a> page for how we trace and fix leaks, call <a href="tel:+12672553620">(267) 255-3620</a>, or see our <a href="/services/emergency-roof-repair">24/7 emergency roof repair in Philadelphia</a> for same-day response.`,
+      footnote: `Water coming through the ceiling? See our <a href="/services/roof-leak-repair">roof leak repair</a> page for how we trace and fix leaks, call <a href="tel:+12672553620">(267) 255-3620</a>, or see our <a href="/services/emergency-roof-repair">24-hour emergency roof repair in Philadelphia</a> for same-day response.`,
     },
     projectShowcase: {
       heading: "Recent Project: Northern Liberties Fiberglass Roof Repair",
@@ -1019,21 +1019,21 @@ export const services: Service[] = [
     slug: "emergency-roof-repair",
     title: "Emergency Roof Repair",
     shortTitle: "Emergency Repairs",
-    tagline: "24/7 Emergency Roof Repair Philadelphia — Same-Day Response",
+    tagline: "24-Hour Emergency Roof Repair Philadelphia — Same-Day Response",
     category: "roofing",
     description:
-      "Emergency roof repair Philadelphia — 24/7 response for active leaks, storm damage, and fallen debris. Licensed PA184779, insured, same-day tarping. Call (267) 255-3620.",
+      "Emergency roof repair Philadelphia — 24-hour response (Sun–Fri) for active leaks, storm damage, and fallen debris. Licensed PA184779, insured, same-day tarping. Call (267) 255-3620.",
     // Biggest DEEP RANK lever in GSC: "emergency roof repair" 3,718 impr @ pos 21,
     // "emergency roof leak repair" 2,192 @ 19.6 (28d, 2026-07). Urgency-first snippet.
-    metaTitle: "24/7 Emergency Roof Repair Philadelphia — On-Site Today",
+    metaTitle: "24-Hour Emergency Roof Repair Philadelphia — On-Site Today",
     metaDescription:
-      "Roof leaking now? 24/7 emergency roof repair & same-day tarping in Philadelphia. Licensed PA184779, insured, insurance claim help. Call (267) 255-3620.",
+      "Roof leaking now? 24-hour emergency roof repair (Sun–Fri) & same-day tarping in Philadelphia. Licensed PA184779, insured, insurance claim help. Call (267) 255-3620.",
     icon: "",
     image: "/images/emergency-roof-repair-philadelphia.jpg",
     heroDescription:
-      "When a roofing emergency strikes, every minute matters. Whether it's a violent storm that rips shingles off your roof, a tree limb that crashes through, or an active leak pouring water into your living room, you need emergency roof repair Philadelphia PA homeowners can actually reach — day or night. Adilay Roofing provides 24/7 emergency roof repair in Philadelphia and across Northeast Philadelphia, South Philly, Manayunk, Roxborough, Fishtown, Germantown, and the surrounding counties of Bucks, Montgomery, Delaware, and Chester. Licensed under PA184779 and fully insured, our Philadelphia emergency roof repair crew is equipped to stabilize your property fast. Storm damage and roof leaks don't wait for business hours — and we don't either. When you call, we dispatch an emergency roofer to your Philadelphia property for rapid tarping, leak containment, and temporary weatherproofing, then return for permanent repairs once the situation is secure. Our experienced crew has handled every kind of Philadelphia roofing emergency: wind damage, hail damage, ice dam leaks, fallen trees, and structural collapse. We also provide detailed photo and written damage documentation to support your homeowner's insurance claim — we'll work directly with your carrier if needed. Don't let an emergency roof situation turn into thousands of dollars in interior water damage. Call Adilay Roofing at (267) 255-3620 for the fastest emergency roof repair in Philadelphia — free estimates, honest pricing, and a licensed Philadelphia roofer on your property the same day whenever possible.",
+      "When a roofing emergency strikes, every minute matters. Whether it's a violent storm that rips shingles off your roof, a tree limb that crashes through, or an active leak pouring water into your living room, you need emergency roof repair Philadelphia PA homeowners can actually reach — day or night. Adilay Roofing provides 24-hour emergency roof repair, Sunday through Friday, in Philadelphia and across Northeast Philadelphia, South Philly, Manayunk, Roxborough, Fishtown, Germantown, and the surrounding counties of Bucks, Montgomery, Delaware, and Chester. Licensed under PA184779 and fully insured, our Philadelphia emergency roof repair crew is equipped to stabilize your property fast. Storm damage and roof leaks don't wait for business hours — and we don't either. When you call, we dispatch an emergency roofer to your Philadelphia property for rapid tarping, leak containment, and temporary weatherproofing, then return for permanent repairs once the situation is secure. Our experienced crew has handled every kind of Philadelphia roofing emergency: wind damage, hail damage, ice dam leaks, fallen trees, and structural collapse. We also provide detailed photo and written damage documentation to support your homeowner's insurance claim — we'll work directly with your carrier if needed. Don't let an emergency roof situation turn into thousands of dollars in interior water damage. Call Adilay Roofing at (267) 255-3620 for the fastest emergency roof repair in Philadelphia — free estimates, honest pricing, and a licensed Philadelphia roofer on your property the same day whenever possible.",
     benefits: [
-      "24/7 emergency response for urgent roof situations",
+      "24-hour emergency response, Sunday through Friday",
       "Rapid tarping and temporary protection to stop active leaks",
       "Storm damage repair for wind, hail, and fallen debris",
       "Insurance claim documentation and assistance",
@@ -1056,7 +1056,7 @@ export const services: Service[] = [
       {
         question: "How quickly can you respond to a roofing emergency in Philadelphia?",
         answer:
-          "We strive to respond to emergency roof repair calls within hours, not days. For active leaks and storm damage, we prioritize same-day response to secure your property and prevent further damage. Call us any time — day or night — and we will dispatch our crew as quickly as possible.",
+          "We strive to respond to emergency roof repair calls within hours, not days. For active leaks and storm damage, we prioritize same-day response to secure your property and prevent further damage. Call us day or night, Sunday through Friday, and we will dispatch our crew as quickly as possible.",
       },
       {
         question: "How much does emergency roof repair cost in Philadelphia?",
@@ -1081,7 +1081,7 @@ export const services: Service[] = [
       {
         question: "Do you work nights and weekends for emergency roof repairs?",
         answer:
-          "Yes. Adilay Roofing answers the phone 24 hours a day, seven days a week for emergency roof repair calls across Philadelphia. Storms do not wait for business hours and neither do we. Call (267) 255-3620 any time, day or night.",
+          "Nights and Sundays, yes. Adilay Roofing answers the phone 24 hours a day, Sunday through Friday, for emergency roof repair calls across Philadelphia. We are closed on Saturday. Call (267) 255-3620 day or night, Sunday through Friday.",
       },
       {
         question: "Which Philadelphia neighborhoods do you cover for emergency roof repair?",
@@ -1134,12 +1134,12 @@ export const services: Service[] = [
         // quotable answer.
         question: "Who does emergency roof tarping in Philadelphia?",
         answer:
-          "Adilay Roofing provides 24/7 emergency roof tarping across Philadelphia and the surrounding counties. Call (267) 255-3620 any time — we dispatch a crew, typically the same day, to install a secured reinforced tarp that stops water intrusion after wind, storm, or tree damage. Tarping is free to quote and usually reimbursable through homeowner's insurance.",
+          "Adilay Roofing provides 24-hour emergency roof tarping, Sunday through Friday, across Philadelphia and the surrounding counties. Call (267) 255-3620 day or night — we dispatch a crew, typically the same day, to install a secured reinforced tarp that stops water intrusion after wind, storm, or tree damage. Tarping is free to quote and usually reimbursable through homeowner's insurance.",
       },
       {
         question: "Do you offer 24 hour roof repair?",
         answer:
-          "Yes. Adilay Roofing answers emergency roof repair calls 24 hours a day, including nights, weekends and holidays. Call (267) 255-3620 and you reach a person, not an answering service queue. For an active leak we prioritise stabilisation first — tarping and temporary weatherproofing to stop water entering the house — then schedule the permanent repair in daylight when it can be done properly. Chasing a permanent fix at 2am in driving rain produces work that has to be redone.",
+          "Yes. Adilay Roofing answers emergency roof repair calls 24 hours a day, Sunday through Friday, including nights. We are closed on Saturday. Call (267) 255-3620 and you reach a person, not an answering service queue. For an active leak we prioritise stabilisation first — tarping and temporary weatherproofing to stop water entering the house — then schedule the permanent repair in daylight when it can be done properly. Chasing a permanent fix at 2am in driving rain produces work that has to be redone.",
       },
       {
         question: "Is there emergency roof leak repair near me?",
@@ -1184,7 +1184,7 @@ export const services: Service[] = [
         heading: "Our Same-Day Emergency Roof Repair Response Timeline",
         html: `<p>When you call (267) 255-3620 for emergency roof repair in Philadelphia, here is exactly what happens next.</p>
 <ol>
-  <li><strong>Call received, 24/7.</strong> A real person from Adilay Roofing answers and gets the basics — your address, what you are seeing, and how fast water is coming in. If the leak is actively filling ceilings or pouring down walls, we prioritize your call immediately.</li>
+  <li><strong>Call received, 24 hours, Sunday–Friday.</strong> A real person from Adilay Roofing answers and gets the basics — your address, what you are seeing, and how fast water is coming in. If the leak is actively filling ceilings or pouring down walls, we prioritize your call immediately.</li>
   <li><strong>Dispatch within hours for active leaks.</strong> For emergency roof repair across Philadelphia, Bucks, Montgomery, Delaware, and Chester counties, our crew is typically on your property the same day. During major storm events we schedule by severity — active interior leaks come first.</li>
   <li><strong>On-site diagnosis and photo documentation.</strong> A licensed Philadelphia emergency roofer walks the roof, identifies the source of the leak, and photographs every point of damage. You get the photos; so does your insurance adjuster if there is a claim.</li>
   <li><strong>Emergency tarping or temporary weatherproofing.</strong> If the leak cannot be permanently fixed on the spot — weather, time of day, scope of damage — we install a properly-secured emergency tarp or temporary flashing to stop water from entering until permanent repairs can be completed.</li>
@@ -1231,7 +1231,7 @@ export const services: Service[] = [
 <h3><a href="/service-areas/germantown">Germantown, Mount Airy, and Chestnut Hill</a></h3>
 <p>Older Victorians and stone colonials in these neighborhoods often still carry original slate or built-up tar roofs well past their intended lifespan. Sudden failures are common after heavy winter weather.</p>
 <h3><a href="/service-areas/philadelphia">All of Philadelphia County</a></h3>
-<p>From Center City brownstones to the Far Northeast, from West Philly rowhouses to Chestnut Hill — if you need emergency roof repair in Philadelphia PA, Adilay Roofing is already nearby. Call <a href="tel:+12672553620">(267) 255-3620</a> any time.</p>`,
+<p>From Center City brownstones to the Far Northeast, from West Philly rowhouses to Chestnut Hill — if you need emergency roof repair in Philadelphia PA, Adilay Roofing is already nearby. Call <a href="tel:+12672553620">(267) 255-3620</a> day or night, Sunday through Friday.</p>`,
       },
     ],
   },

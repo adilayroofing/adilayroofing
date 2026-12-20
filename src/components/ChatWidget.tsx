@@ -326,7 +326,7 @@ export default function ChatWidget() {
           { role: "user", content: trimmed },
           {
             role: "assistant",
-            content: `This chat has reached its limit — but I don't want to leave you hanging! Call or text us at ${company.phone} (24/7) and the team will take it from here.`,
+            content: `This chat has reached its limit — but I don't want to leave you hanging! Call or text us at ${company.phone} (24 hours, Sunday–Friday) and the team will take it from here.`,
           },
         ]);
         setInput("");
@@ -374,7 +374,7 @@ export default function ChatWidget() {
           ...prev,
           {
             role: "assistant",
-            content: `Hmm, I couldn't connect just now. Please try again in a moment, or call us at ${company.phone} — we're available 24/7.`,
+            content: `Hmm, I couldn't connect just now. Please try again in a moment, or call us at ${company.phone} — we're available 24 hours a day, Sunday through Friday.`,
           },
         ]);
       } finally {

@@ -36,7 +36,7 @@ If your Philadelphia rowhome's flat roof leaks every winter, and a contractor ha
 
 We work on flat roofs across South Philly, Fishtown, Kensington, Port Richmond, Northern Liberties, and the rest of Philadelphia's rowhome neighborhoods every week of the year. The pattern of "leaks every winter, dry every summer" comes up in maybe 30 percent of our winter calls. This guide walks through what's actually happening, what the real fix looks like, and how to know if the contractor you are talking to is the right one to do it.
 
-**Got water coming in right now?** Call **[(267) 255-3620](tel:+12672553620)**. We provide 24/7 emergency response across Philadelphia, Bucks, Montgomery, Delaware, and Chester County. We will tarp, apply cold-weather sealant, and stop the active leak before talking about permanent repair.
+**Got water coming in right now?** Call **[(267) 255-3620](tel:+12672553620)**. We provide 24-hour emergency response, Sunday through Friday, across Philadelphia, Bucks, Montgomery, Delaware, and Chester County. We will tarp, apply cold-weather sealant, and stop the active leak before talking about permanent repair.
 
 ![Adilay Roofing flat roof project with the Philadelphia skyline in the background](/images/flat-roof-repair-philadelphia-skyline.jpg "Working on a flat rowhome roof in Philadelphia. Most of the winter-only leaks we get called for trace back to one of four specific failure modes.")
 

@@ -146,7 +146,7 @@ export default async function ContactPage() {
                         {company.phone}
                       </a>
                       <p className="text-brand-gray text-sm mt-1">
-                        24/7 (Closed Saturdays)
+                        24 hours, Sun–Fri (closed Saturday)
                       </p>
                     </div>
                   </div>
@@ -266,7 +266,7 @@ export default async function ContactPage() {
                           <span>{company.hours.saturday}</span>
                         </li>
                         <li className="text-brand-red font-medium mt-2">
-                          24/7 Emergency Service Available
+                          24-Hour Emergency Service, Sun–Fri
                         </li>
                       </ul>
                     </div>

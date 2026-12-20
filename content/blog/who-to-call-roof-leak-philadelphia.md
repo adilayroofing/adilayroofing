@@ -75,7 +75,7 @@ The license matters for a boring reason too: insured contractors carry the liabi
 
 So you know what you're agreeing to when you dial — the process on our end:
 
-1. **The call** — a real person, day or night, at (267) 255-3620. We ask what you're seeing, where, and whether it's active. Active leaks get triaged for same-day.
+1. **The call** — a real person, day or night, Sunday through Friday, at (267) 255-3620. We ask what you're seeing, where, and whether it's active. Active leaks get triaged for same-day.
 2. **On-site diagnosis** — we trace the leak to its source, not its symptom. Roof-level inspection, moisture checks, hose testing if the entry point is hiding.
 3. **A written quote, free** — what we found, what it takes to fix it, and the number. No obligation; the [estimate is free](/get-quote) whether or not you hire us.
 4. **The repair** — most single-source leaks are fixed in one visit. If weather or scope requires it, we stabilize first (tarp or temporary seal) and complete the permanent repair on the next dry day.

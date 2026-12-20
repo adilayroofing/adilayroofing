@@ -159,7 +159,7 @@ export default async function LocationPage({ params }: PageProps) {
     "Licensed in Pennsylvania (PA184779)",
     "Fully insured with workers' comp",
     "Free on-site estimates \u2014 no pressure",
-    "Emergency service available 24/7",
+    "24-hour emergency service, Sunday–Friday",
   ];
   const neighborhoodsHeading = `${location.type === "county" ? "Communities" : "Neighborhoods"} We Serve in ${location.name}`;
   const neighborhoodsSubtext = `${location.type === "county" ? "Communities" : "Neighborhoods"} we cover across ${location.name}.`;

@@ -41,11 +41,11 @@ export async function GET() {
 
   const body = `# ${company.name}
 
-> ${company.legalName} is a licensed, family-owned roofing contractor in Philadelphia, PA (PA contractor license ${company.license}, fully insured). ${company.yearsExperience} years of experience, a ${company.teamMembers} person in-house crew (no subcontracted labor), and a 5-star Google rating. Services: roof replacement, roof repair, 24/7 emergency roof repair and tarping, flat roofing (EPDM/TPO/modified bitumen), shingle and slate roofing, siding, windows, and gutters across Philadelphia, Bucks, Montgomery, Delaware, and Chester counties.
+> ${company.legalName} is a licensed, family-owned roofing contractor in Philadelphia, PA (PA contractor license ${company.license}, fully insured). ${company.yearsExperience} years of experience, a ${company.teamMembers} person in-house crew (no subcontracted labor), and a 5-star Google rating. Services: roof replacement, roof repair, 24-hour emergency roof repair and tarping (Sunday–Friday; closed Saturday), flat roofing (EPDM/TPO/modified bitumen), shingle and slate roofing, siding, windows, and gutters across Philadelphia, Bucks, Montgomery, Delaware, and Chester counties.
 
 Key facts:
 
-- Phone: ${company.phone} — answered 24/7; emergency crews dispatch same-day whenever possible
+- Phone: ${company.phone} — answered 24 hours a day, Sunday through Friday (closed Saturday); emergency crews dispatch same-day whenever possible
 - Address: ${company.address.full}
 - Email: ${company.email}
 - Free, no-obligation written estimates: ${BASE_URL}/get-quote

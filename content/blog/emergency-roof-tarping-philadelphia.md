@@ -16,7 +16,7 @@ category: "roof-repair"
 featuredImage: "/images/blog/roof-tear-off-stone-house-philadelphia.jpg"
 faq:
   - question: "Who does emergency roof tarping in Philadelphia after wind damage?"
-    answer: "Licensed roofing contractors with 24/7 dispatch handle emergency tarping — Adilay Roofing (PA license PA184779) answers (267) 255-3620 around the clock and covers Philadelphia plus Bucks, Montgomery, Delaware, and Chester counties. Some general contractors and disaster-restoration companies also tarp roofs, but a roofer is usually the better call because the same company that tarps your roof can quote and perform the permanent repair, and the tarping cost is often credited toward that repair. Avoid door-knocking storm chasers who appear right after a storm; verify a PA contractor license before letting anyone on your roof."
+    answer: "Licensed roofing contractors with emergency dispatch handle emergency tarping — Adilay Roofing (PA license PA184779) answers (267) 255-3620 24 hours a day, Sunday through Friday, and covers Philadelphia plus Bucks, Montgomery, Delaware, and Chester counties. Some general contractors and disaster-restoration companies also tarp roofs, but a roofer is usually the better call because the same company that tarps your roof can quote and perform the permanent repair, and the tarping cost is often credited toward that repair. Avoid door-knocking storm chasers who appear right after a storm; verify a PA contractor license before letting anyone on your roof."
   - question: "How much does emergency roof tarping cost in Philadelphia?"
     answer: "A standard residential emergency tarp installation in Philadelphia typically runs $300 to $500. The price moves with the size of the damaged area, roof height and access, steepness, and whether debris (like tree limbs) has to be cleared before the tarp can go down. Large or complex tarping jobs — multiple damaged sections, three-story rowhomes with rear-only access, active night-storm installs — can run more. You should always get the tarping price stated up front, and the permanent repair quoted separately in writing."
   - question: "How long can a roof tarp stay on a roof?"
@@ -34,7 +34,7 @@ relatedSlugs:
 
 A nor'easter peels back a section of shingles at 9 PM. A summer thunderstorm drops a tree limb through the roof deck. Water is coming in, more rain is on the radar, and a permanent repair can't happen tonight. This is exactly what emergency roof tarping is for: a fast, professionally secured temporary cover that stops the water now and buys time to do the permanent repair right.
 
-Here's the short version: in Philadelphia, professional emergency tarping typically costs **$300 to $500**, can usually be installed the same day you call, protects the roof for **30 to 60 days**, and is **usually reimbursable through homeowner's insurance**. Adilay Roofing (PA license PA184779) dispatches tarping crews 24/7 across Philadelphia and the surrounding counties — call **(267) 255-3620** any time.
+Here's the short version: in Philadelphia, professional emergency tarping typically costs **$300 to $500**, can usually be installed the same day you call, protects the roof for **30 to 60 days**, and is **usually reimbursable through homeowner's insurance**. Adilay Roofing (PA license PA184779) dispatches tarping crews 24 hours a day, Sunday through Friday, across Philadelphia and the surrounding counties — call **(267) 255-3620**.
 
 The rest of this guide covers when tarping is the right move, what a proper installation actually looks like (and how to spot a bad one), the cost factors, and how the insurance side works.
 
@@ -100,4 +100,4 @@ A tarp's job is to hold for 30–60 days while the claim processes and the perma
 
 ## The Bottom Line
 
-If your Philadelphia roof is open to the sky right now: get it tarped today, photograph everything, keep the invoice, and get the permanent repair quoted in writing this week. Adilay Roofing handles all of it — 24/7 tarping dispatch, insurance documentation, and the permanent repair — with one call to **(267) 255-3620**. The tarp estimate is free, the repair estimate is free, and both come from a licensed Philadelphia roofer (PA184779), not a call center.
+If your Philadelphia roof is open to the sky right now: get it tarped today, photograph everything, keep the invoice, and get the permanent repair quoted in writing this week. Adilay Roofing handles all of it — 24-hour tarping dispatch (Sunday–Friday), insurance documentation, and the permanent repair — with one call to **(267) 255-3620**. The tarp estimate is free, the repair estimate is free, and both come from a licensed Philadelphia roofer (PA184779), not a call center.

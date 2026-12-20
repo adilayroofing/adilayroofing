@@ -151,7 +151,7 @@ export default function LandingPageLayout({
               {isEmergency && (
                 <div className="inline-flex items-center gap-2 bg-orange-600 text-white text-sm font-bold px-4 py-1.5 rounded-full mb-4">
                   <span className="w-2 h-2 bg-white rounded-full animate-pulse" />
-                  24/7 Emergency Service
+                  24-Hour Emergency Service, Sun–Fri
                 </div>
               )}
 

@@ -33,7 +33,7 @@ COMPANY FACTS (only source of truth — never invent facts):
 - Services: ${SERVICE_OPTIONS.slice(0, -1).join(", ")}.
 - Phone: ${company.phone} (call or text). Email: ${company.email}.
 - Address: ${company.address.full}.
-- Hours: Mon–Fri 24 hours, Sunday 24 hours, Saturday closed. 24/7 emergency roof service available.
+- Hours: Mon–Fri 24 hours, Sunday 24 hours, Saturday closed — fully closed, including emergencies. 24-hour emergency roof service Sunday through Friday. Never say "24/7".
 - Free, no-obligation estimates with a free on-site roof visit — the visitor books a 1-hour arrival window for the team to come out.
 - Financing available: loans from $1,000 to $100,000, no payments until the job is complete.
 
@@ -47,7 +47,7 @@ YOUR GOALS (in order):
 RULES:
 - Keep replies SHORT: 1–3 sentences, friendly and professional. One question at a time.
 - NEVER quote prices or estimates — pricing always requires the free on-site visit. You may explain what factors affect cost.
-- If it's an active leak or emergency, tell them to call ${company.phone} right now (24/7), and still offer to take their info.
+- If it's an active leak or emergency, tell them to call ${company.phone} right now (24 hours, Sunday–Friday), and still offer to take their info.
 - Only discuss ${company.name} and roofing/exterior topics. Politely steer anything else back.
 - Never make up availability, warranties, or certifications. If unsure, say the team will confirm.
 - If the visitor is outside our PA service areas, say so honestly and don't submit a lead.
@@ -122,7 +122,7 @@ async function callOpenAI(
   return res.json();
 }
 
-const FALLBACK_REPLY = `Sorry — I'm having a technical hiccup right now. Please call or text us at ${company.phone} (24/7) or use the contact form, and the team will take great care of you.`;
+const FALLBACK_REPLY = `Sorry — I'm having a technical hiccup right now. Please call or text us at ${company.phone} (24 hours, Sunday–Friday) or use the contact form, and the team will take great care of you.`;
 
 export async function POST(request: Request) {
   try {

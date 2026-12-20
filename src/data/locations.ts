@@ -129,7 +129,7 @@ export const locations: Location[] = [
       },
       {
         heading: "Emergency and Same-Day Response Across the City",
-        html: `<p>If your roof is leaking right now, call <a href="tel:+12672553620">(267) 255-3620</a>. Our shop is at 2020 Dreer Street in Kensington — from there we can get a tarping crew to most of Philadelphia within 30–60 minutes during business hours, and we maintain a 24/7 emergency line for after-hours leaks. Response time depends on traffic and what's already in progress, but the closer your home is to North Philly, Fishtown, Northern Liberties, Port Richmond, Kensington, or Center City, the faster we'll be there. We carry full tarping kits, leak-tracing tools, and temporary patch materials on every truck so the first visit can stop the active damage before we even talk about permanent repair.</p>
+        html: `<p>If your roof is leaking right now, call <a href="tel:+12672553620">(267) 255-3620</a>. Our shop is at 2020 Dreer Street in Kensington — from there we can get a tarping crew to most of Philadelphia within 30–60 minutes during business hours, and our emergency line is answered 24 hours a day, Sunday through Friday, for after-hours leaks. Response time depends on traffic and what's already in progress, but the closer your home is to North Philly, Fishtown, Northern Liberties, Port Richmond, Kensington, or Center City, the faster we'll be there. We carry full tarping kits, leak-tracing tools, and temporary patch materials on every truck so the first visit can stop the active damage before we even talk about permanent repair.</p>
 <p>For non-emergency repairs and replacements, we typically schedule on-site free estimates within 1–3 business days.</p>`,
       },
       {
@@ -207,7 +207,7 @@ export const locations: Location[] = [
       {
         question: "How quickly can you respond to storm damage in Bucks County?",
         answer:
-          "For lower Bucks (Bensalem, Levittown, Langhorne, Bristol, Yardley) we're typically on-site within 2–4 hours via I-95 or Route 1. For central Bucks (Newtown, Doylestown, Warrington, Warminster) plan on 3–5 hours during business hours. Upper Bucks (Quakertown, Perkasie) can be later in the day depending on traffic. Our 24/7 line takes calls overnight — we'll dispatch as soon as it's safe to be on a roof.",
+          "For lower Bucks (Bensalem, Levittown, Langhorne, Bristol, Yardley) we're typically on-site within 2–4 hours via I-95 or Route 1. For central Bucks (Newtown, Doylestown, Warrington, Warminster) plan on 3–5 hours during business hours. Upper Bucks (Quakertown, Perkasie) can be later in the day depending on traffic. Our emergency line takes calls overnight, Sunday through Friday — we'll dispatch as soon as it's safe to be on a roof.",
       },
     ],
     bodySections: [
@@ -456,7 +456,7 @@ export const locations: Location[] = [
       },
       {
         heading: "Western Weather: Wind, Mature Trees, and Ice",
-        html: "<p>Storms crossing Pennsylvania hit Chester County first among our service areas, and the county's mature tree canopy turns wind events into roof events — limb strikes and wind-lifted shingles are our most common emergency calls from Chester County, and ice storms add tree loading in winter. Our <a href='/services/emergency-roof-repair'>24/7 emergency crew</a> covers the entire county with same-day tarping, and our <a href='/services/storm-damage-roof-repair'>storm damage service</a> handles the insurance documentation. County note: permits are municipal here, and Chester County has dozens of townships and boroughs each with its own process — we pull the right permit for your municipality as part of every job.</p>",
+        html: "<p>Storms crossing Pennsylvania hit Chester County first among our service areas, and the county's mature tree canopy turns wind events into roof events — limb strikes and wind-lifted shingles are our most common emergency calls from Chester County, and ice storms add tree loading in winter. Our <a href='/services/emergency-roof-repair'>24-hour emergency crew</a> covers the entire county with same-day tarping, and our <a href='/services/storm-damage-roof-repair'>storm damage service</a> handles the insurance documentation. County note: permits are municipal here, and Chester County has dozens of townships and boroughs each with its own process — we pull the right permit for your municipality as part of every job.</p>",
       },
     ],
   },
@@ -699,7 +699,7 @@ export const locations: Location[] = [
       {
         question: "Can you do an emergency roof tarp in Fishtown today?",
         answer:
-          "Almost always — yes. From our Kensington shop we can have a tarping crew on most Fishtown blocks within 20–40 minutes during business hours, and our 24/7 emergency line covers nights and weekends. Active leak in your living room? Call (267) 255-3620 right now.",
+          "Almost always — yes. From our Kensington shop we can have a tarping crew on most Fishtown blocks within 20–40 minutes during business hours, and our emergency line covers nights and Sundays (we are closed on Saturday). Active leak in your living room? Call (267) 255-3620 right now.",
       },
       {
         question: "Are there any historic restrictions on roofing materials in Fishtown?",
@@ -1745,7 +1745,7 @@ export const locations: Location[] = [
       {
         question: "Can you handle emergency roof repairs in Langhorne?",
         answer:
-          "Yes. We respond to Langhorne emergency calls typically within 2–4 hours, providing same-day tarping and leak stabilization to prevent further interior damage. Our I-95 proximity means we're among the fastest responders in lower Bucks County. Call (267) 255-3620 for 24/7 emergency service.",
+          "Yes. We respond to Langhorne emergency calls typically within 2–4 hours, providing same-day tarping and leak stabilization to prevent further interior damage. Our I-95 proximity means we're among the fastest responders in lower Bucks County. Call (267) 255-3620 for 24-hour emergency service, Sunday through Friday.",
       },
       {
         question: "Do you work on historic homes in Langhorne Borough?",
@@ -2412,7 +2412,7 @@ export const locations: Location[] = [
       {
         question: "How fast can you get to Germantown for an emergency leak?",
         answer:
-          "Typically within the same day. Germantown is a short drive from our Kensington headquarters, and we prioritize active leaks to prevent interior damage. We'll tarp and stabilize the roof immediately, then schedule permanent repairs once the storm passes. Call (267) 255-3620 for 24/7 emergency service.",
+          "Typically within the same day. Germantown is a short drive from our Kensington headquarters, and we prioritize active leaks to prevent interior damage. We'll tarp and stabilize the roof immediately, then schedule permanent repairs once the storm passes. Call (267) 255-3620 for 24-hour emergency service, Sunday through Friday.",
       },
       {
         question: "How much does it cost to replace a slate roof in Germantown?",
@@ -2705,7 +2705,7 @@ export const locations: Location[] = [
       {
         question: "How quickly can you respond to a Chester roof emergency?",
         answer:
-          "We respond to Chester emergency calls typically within 2–4 hours, providing same-day tarping and leak stabilization. Chester is a short drive via I-95 from our Philadelphia headquarters, so we can mobilize quickly for storm damage, active leaks, and wind damage. Call (267) 255-3620 for 24/7 emergency response.",
+          "We respond to Chester emergency calls typically within 2–4 hours, providing same-day tarping and leak stabilization. Chester is a short drive via I-95 from our Philadelphia headquarters, so we can mobilize quickly for storm damage, active leaks, and wind damage. Call (267) 255-3620 for 24-hour emergency response, Sunday through Friday.",
       },
       {
         question: "Can you help with insurance claims for storm damage in Chester?",

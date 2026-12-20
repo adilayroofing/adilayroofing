@@ -52,7 +52,7 @@ export const faqs = [
   {
     question: "Can you help with emergency roof repairs?",
     answer:
-      "Absolutely. We offer 24/7 emergency roof repair service. If you have an active leak or storm damage, call us right away at (267) 255-3620. We respond quickly to prevent further damage to your property.",
+      "Absolutely. We offer 24-hour emergency roof repair service, Sunday through Friday (we are closed on Saturday). If you have an active leak or storm damage, call us right away at (267) 255-3620. We respond quickly to prevent further damage to your property.",
   },
   {
     question: "Do you offer financing for roof replacement or repair?",

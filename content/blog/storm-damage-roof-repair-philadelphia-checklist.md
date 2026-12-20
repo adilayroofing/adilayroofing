@@ -37,7 +37,7 @@ Philadelphia gets hit by roof-damaging weather several times a year — nor'east
 
 This is the complete checklist, in order. Follow it and you'll protect your house, your insurance claim, and your wallet. Skip steps — especially the documentation ones — and you'll feel it weeks later when the adjuster starts asking questions.
 
-Adilay Roofing has handled storm calls across Philadelphia for 20+ years (PA license PA184779). The emergency line is **(267) 255-3620**, answered 24/7.
+Adilay Roofing has handled storm calls across Philadelphia for 20+ years (PA license PA184779). The emergency line is **(267) 255-3620**, answered 24 hours a day, Sunday through Friday.
 
 ## Step 1: Safety First — From the Ground
 

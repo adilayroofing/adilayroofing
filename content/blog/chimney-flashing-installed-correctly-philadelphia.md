@@ -36,7 +36,7 @@ Chimney flashing is the single most common leak point on Philadelphia rowhomes, 
 
 We've rebuilt chimney flashings on hundreds of Philadelphia rowhomes, twins, and detached homes over our 20+ years in business, license PA184779. The good news: there is a clear, objective standard for what right looks like. The bad news: a lot of working contractors don't meet it, and most homeowners can't tell from the ground whether they got the real job or the cheap version.
 
-**Got an active chimney leak right now?** Call **[(267) 255-3620](tel:+12672553620)**. We provide 24/7 emergency response across Philadelphia, Bucks, Montgomery, Delaware, and Chester County. We will tarp the area, contain the water, and give you a written assessment of what the permanent repair requires.
+**Got an active chimney leak right now?** Call **[(267) 255-3620](tel:+12672553620)**. We provide 24-hour emergency response, Sunday through Friday, across Philadelphia, Bucks, Montgomery, Delaware, and Chester County. We will tarp the area, contain the water, and give you a written assessment of what the permanent repair requires.
 
 ![Adilay Roofing repair work on a Philadelphia roof](/images/roof-repair-philadelphia.jpg "On every chimney inspection we do in Philly, the first thing we look for is whether there are two distinct layers of flashing or just one. That single question answers most of it.")
 
