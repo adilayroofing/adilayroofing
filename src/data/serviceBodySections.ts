@@ -120,10 +120,6 @@ export const SERVICE_BODY_SECTIONS: Record<string, BodySection[]> = {
       html: "<p>Philadelphia is in <strong>climate zone 4</strong>, which means our windows need to handle both summer heat and winter cold. Look for <strong>U-factor ≤ 0.30</strong> (lower = better insulation) and <strong>SHGC (Solar Heat Gain Coefficient) between 0.25 and 0.40</strong> (low enough to block summer heat, high enough to let in winter sun). All Energy Star Most Efficient windows we install meet or exceed these specs. Triple-pane windows are worth the upgrade in upper-floor bedrooms facing the street or in any room where you can hear traffic noise — the sound damping is dramatic.</p>",
     },
     {
-      heading: "Lead Paint and Older Philadelphia Homes — What You Need to Know",
-      html: "<p>If your home was built before 1978 (which covers most of Philadelphia), your existing window frames likely have lead paint. EPA's Renovation, Repair and Painting (RRP) Rule requires any contractor working on a pre-1978 home to be lead-safe certified — we are. Our crews use HEPA vacuums, plastic containment, and certified disposal procedures so the window swap doesn't contaminate your home with lead dust. We also test the existing paint at no charge before starting work so you know exactly what you're dealing with.</p>",
-    },
-    {
       heading: "Egress Windows in Bedrooms — A Code Requirement, Not a Suggestion",
       html: "<p>Philadelphia building code requires every bedroom to have at least one window that meets <strong>egress dimensions</strong>: minimum 5.7 sq ft of openable area, minimum 24-inch height and 20-inch width, and a sill no higher than 44 inches off the floor. If your existing bedroom window doesn't meet egress, code requires we enlarge the rough opening to a window that does. This is mandatory for any window replacement that requires a permit, and it's the difference between a passable life-safety setup and being trapped in a fire.</p>",
     },
