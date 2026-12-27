@@ -157,15 +157,15 @@ export const SERVICE_BODY_SECTIONS: Record<string, BodySection[]> = {
   "commercial-roofing": [
     {
       heading: "Commercial vs Residential — Why Commercial Roofing Is Its Own Discipline",
-      html: "<p>Commercial roofing in Philadelphia is structurally and procedurally different from residential. Buildings are larger (often 5,000+ sq ft of roof area), almost always low-slope or fully flat, carry HVAC and refrigeration loads on the roof, and require <strong>certified installers</strong> for manufacturer warranty coverage. We're licensed PA184779 and certified by GAF, Carlisle, and Firestone for commercial flat-roofing systems. Insurance requirements are also higher — we carry $2M general liability and a $1M umbrella policy that meet the additional-insured requirements most Philadelphia commercial property owners need before any work starts.</p>",
+      html: "<p>Commercial roofing in Philadelphia is structurally and procedurally different from residential. Buildings are larger (often 5,000+ sq ft of roof area), almost always low-slope or fully flat, carry HVAC and refrigeration loads on the roof, and need careful detailing around every drain, curb, and penetration. We're licensed in Pennsylvania (PA184779). Insurance requirements are also higher — we carry $2M general liability and a $1M umbrella policy that meet the additional-insured requirements most Philadelphia commercial property owners need before any work starts.</p>",
     },
     {
       heading: "Flat Membrane Systems — TPO, EPDM, and Modified Bitumen for Commercial",
       html: "<p>For commercial flat roofing in Philadelphia we install three membrane systems: <strong>TPO</strong> (60-80 mil heat-welded, white reflective, 20-year manufacturer warranty, best for buildings with summer cooling loads), <strong>EPDM</strong> (60-90 mil, black or white, 25-year warranty, most forgiving of foot traffic and rooftop equipment), and <strong>modified bitumen</strong> (torch-down or self-adhered, ideal where membrane will see heat or chemical exposure). Pricing per square foot is similar across all three; the right choice depends on building use, equipment loads, and warranty preference.</p>",
     },
     {
-      heading: "Insurance, Certification, and Warranty for Commercial Properties",
-      html: "<p>Commercial property owners and managers need three things from a roofing contractor before any work can start: <strong>certificates of insurance</strong> naming the building owner as additionally insured, <strong>manufacturer certification</strong> for the membrane system being installed (required for the manufacturer warranty to be valid), and a <strong>workmanship warranty</strong> from the installer covering the install itself. We provide all three in writing before kickoff, plus a final closeout package with photos, NDL warranty registration, and as-built drawings of any drainage modifications.</p>",
+      heading: "Insurance, Paperwork, and Warranty for Commercial Properties",
+      html: "<p>Commercial property owners and managers need three things from a roofing contractor before any work can start: <strong>certificates of insurance</strong> naming the building owner as additionally insured, a <strong>written, itemized scope</strong> naming the membrane system being installed, and a <strong>workmanship warranty</strong> from the installer covering the install itself. We provide all three in writing before kickoff, plus a final closeout package with photos, the manufacturer's material warranty paperwork, and as-built drawings of any drainage modifications.</p>",
     },
     {
       heading: "Maintenance Contracts That Keep Warranties Valid",
@@ -181,7 +181,7 @@ export const SERVICE_BODY_SECTIONS: Record<string, BodySection[]> = {
   "residential-roofing": [
     {
       heading: "What Sets a Good Residential Roofing Contractor Apart in Philadelphia",
-      html: "<p>Anyone with a ladder and a Home Depot account can call themselves a roofer. A real residential roofing contractor in Philadelphia carries the right credentials and works the right way: <strong>state license</strong> (PA HIC# 184779 in our case), <strong>fully insured</strong> with workers' comp and general liability you can verify, <strong>manufacturer certifications</strong> from GAF, CertainTeed, and Owens Corning that unlock enhanced warranties, and <strong>local references</strong> from homes you can drive past in your own neighborhood. We provide all four upfront, before you sign anything.</p>",
+      html: "<p>Anyone with a ladder and a Home Depot account can call themselves a roofer. A real residential roofing contractor in Philadelphia carries the right credentials and works the right way: <strong>state license</strong> (PA HIC# 184779 in our case), <strong>fully insured</strong> with workers' comp and general liability you can verify, <strong>written, itemized estimates</strong> so you know exactly what is being installed, and <strong>local references</strong> from homes you can drive past in your own neighborhood. We provide all four upfront, before you sign anything.</p>",
     },
     {
       heading: "Common Philadelphia Residential Roof Types We Work On",

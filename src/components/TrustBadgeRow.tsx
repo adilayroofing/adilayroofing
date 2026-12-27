@@ -42,17 +42,12 @@ export default function TrustBadgeRow({
           />
         </a>
       </li>
-      <li className="bg-white border border-brand-border rounded-sm flex items-center justify-center gap-1.5 p-1.5 h-14 md:h-16">
-        <img
-          src="/images/gaf-certified-logo.jpg"
-          alt="GAF Certified Contractor"
-          loading="lazy"
-          className="h-full w-auto aspect-square object-contain flex-shrink-0"
-        />
-        <span className="text-brand-dark font-bold text-[11px] md:text-xs leading-tight text-left">
-          GAF
-          <br />
-          Certified
+      <li className="bg-white border border-brand-border rounded-sm flex flex-col items-center justify-center p-1.5 h-14 md:h-16">
+        <span className="text-[10px] md:text-[11px] text-brand-gray font-semibold uppercase tracking-wider leading-tight">
+          Experience
+        </span>
+        <span className="text-brand-dark font-extrabold text-sm md:text-base leading-tight mt-0.5">
+          20+ Years
         </span>
       </li>
       <li className="bg-white border border-brand-border rounded-sm flex flex-col items-center justify-center p-1.5 h-14 md:h-16">
