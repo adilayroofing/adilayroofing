@@ -153,7 +153,7 @@ export const SERVICE_BODY_SECTIONS: Record<string, BodySection[]> = {
   "commercial-roofing": [
     {
       heading: "Commercial vs Residential — Why Commercial Roofing Is Its Own Discipline",
-      html: "<p>Commercial roofing in Philadelphia is structurally and procedurally different from residential. Buildings are larger (often 5,000+ sq ft of roof area), almost always low-slope or fully flat, carry HVAC and refrigeration loads on the roof, and need careful detailing around every drain, curb, and penetration. We're licensed in Pennsylvania (PA184779). Insurance requirements are also higher — we carry $2M general liability and a $1M umbrella policy that meet the additional-insured requirements most Philadelphia commercial property owners need before any work starts.</p>",
+      html: "<p>Commercial roofing in Philadelphia is structurally and procedurally different from residential. Buildings are larger (often 5,000+ sq ft of roof area), almost always low-slope or fully flat, carry HVAC and refrigeration loads on the roof, and need careful detailing around every drain, curb, and penetration. We're licensed in Pennsylvania (PA184779) and fully insured.</p>",
     },
     {
       heading: "Flat Membrane Systems — TPO, EPDM, and Modified Bitumen for Commercial",
